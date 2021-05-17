@@ -14,6 +14,11 @@
   * create API KEY (secret)
   * API key restricted to boezelaar.mailcenter.eu
 
+* made a test google map http://boezelaar.mailcenter.eu/map_test.html 
 
+  * https://developers.google.com/maps/documentation/javascript/adding-a-google-map#all
+
+* map styles 
+"Most developers can use the basic map types noted below. However, you can also modify the presentation of existing map types using Styled Maps or define your own map tiles using custom map types. When providing custom map types, you will need to understand how to modify the map's Map Type Registry."
 
 
