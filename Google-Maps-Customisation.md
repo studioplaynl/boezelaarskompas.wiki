@@ -21,4 +21,13 @@
 * map styles 
 "Most developers can use the basic map types noted below. However, you can also modify the presentation of existing map types using Styled Maps or define your own map tiles using custom map types. When providing custom map types, you will need to understand how to modify the map's Map Type Registry."
 
+  * made a tilt satellite map as an example
+
+* Styled Maps
+
+The StyledMapType allows you to customize the presentation of the standard Google base maps, changing the visual display of such elements as roads, parks, and built-up areas to reflect a different style than that used in the default map type.
+
+For more information about the StyledMapType, see the guide to styled maps. https://developers.google.com/maps/documentation/javascript/styling
+
+
 
