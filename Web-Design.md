@@ -10,7 +10,7 @@ https://uxdesign.cc/creating-horizontal-scrolling-containers-the-right-way-css-g
 Working: https://stackoverflow.com/questions/38901166/horizontal-scrollable-divs-in-a-bootstrap-row
 
 
-1. Spelen met side bar iconen die personen voorstellen, die je kan ‘opsparen’:
+Spelen met side bar iconen die personen voorstellen, die je kan ‘opsparen’:
 
 ⋅⋅⋅Icoontje komt er aan de zijkant bij als je naar beneden scrollt.⋅⋅
 
