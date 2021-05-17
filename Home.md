@@ -1,13 +1,14 @@
-[Figma Link](https://www.figma.com/file/tQwIIekkwrUUrvdlG2YbOV/aardappeloproer?node-id=0%3A1)
+<a href="https://www.figma.com/file/tQwIIekkwrUUrvdlG2YbOV/aardappeloproer?node-id=0%3A1" target="_blank">Figma Link</a>
 
 ***
 
 # Mapping software
-
-[6 Simple Online Map Makers] (https://unearthlabs.com/blog/geospatial-tech/online-map-makers/)
-
-[10 Popular Online Tools for Creating Custom Maps] (https://codecondo.com/10-popular-online-tools-for-creating-custom-maps/)
-
+<p>
+<a href="https://unearthlabs.com/blog/geospatial-tech/online-map-makers/" target="_blank">6 Simple Online Map Makers</a>
+</p>
+<p>
+<a href="https://codecondo.com/10-popular-online-tools-for-creating-custom-maps/" target="_blank">10 Popular Online Tools for Creating Custom Maps</a>
+</p>
 
 Mapbox vs Google Maps
 (https://yalantis.com/blog/mapbox-maps-ready-mobile-apps/)
