@@ -3,6 +3,9 @@
 + 360 panorama's werkend met aframe
 
 Aan het doen:
-+ maken google kaart https://developers.google.com/maps/documentation/javascript/custom-markers
++ maken google kaart https://developers.google.com/maps/documentation/javascript/overview
 
-++ custom markers
+
+
+  + custom markers https://developers.google.com/maps/documentation/javascript/custom-markers
+
