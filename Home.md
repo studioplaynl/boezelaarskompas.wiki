@@ -6,4 +6,4 @@
 * [[Onderzoek|Onderzoek]]
 * [[360 Images & AR in de Browser|Browser AR]]
 * [[Todo|Todo]]
-*[[Done|Done]]
+* [[Done|Done]]
