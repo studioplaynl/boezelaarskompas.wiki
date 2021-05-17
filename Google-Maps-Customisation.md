@@ -25,9 +25,15 @@
 
 * Styled Maps
 
+Standard maps are rasterized.
+
 The StyledMapType allows you to customize the presentation of the standard Google base maps, changing the visual display of such elements as roads, parks, and built-up areas to reflect a different style than that used in the default map type.
 
 For more information about the StyledMapType, see the guide to styled maps. https://developers.google.com/maps/documentation/javascript/styling
+
+Test map id: 23f54df8595a653e
+
+---
 
 * Custom Map Types
 
