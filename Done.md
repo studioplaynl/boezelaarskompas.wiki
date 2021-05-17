@@ -3,6 +3,24 @@
 + 360 panorama's werkend met aframe
 + voorbeeld website: http://boezelaar.mailcenter.eu/
 + [[Lijst van Coordinaten|Coordinaten Lijst]]
+* Google Maps API tests
+  * create project : aardappeloproer1917
+  * enable billing, setup a billing alert of €1/month https://console.cloud.google.com/billing/01CA83-831514-BABF85/budgets?project=aardappeloproer1917
+  * enable javascript API, API list: https://console.cloud.google.com/google/maps-apis/api-list?project=aardappeloproer1917
+  * create API KEY (secret)
+  * API key restricted to boezelaar.mailcenter.eu
+
+* made a test google map http://boezelaar.mailcenter.eu/map_test.html 
+
+  * https://developers.google.com/maps/documentation/javascript/adding-a-google-map#all
+
+* map styles 
+
+  * made a tilt satellite map as an example
+
+* Styled Maps
+
+
 
 Aan het doen:
 + maken google kaart https://developers.google.com/maps/documentation/javascript/overview
