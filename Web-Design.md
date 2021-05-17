@@ -11,10 +11,13 @@ Working: https://stackoverflow.com/questions/38901166/horizontal-scrollable-divs
 
 
 * Spelen met side bar iconen die personen voorstellen, die je kan ‘opsparen’:
-Icoontje komt er aan de zijkant bij als je naar beneden scrollt
+
+..Icoontje komt er aan de zijkant bij als je naar beneden scrollt
 
 ..Dat heet een sticky side bar
+
 ...https://css-tricks.com/a-dynamically-sized-sticky-sidebar-with-html-and-css/
+
 ...https://elementor.com/blog/how-to-create-sticky-sidebar-menu/
 
 
