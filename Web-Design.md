@@ -19,8 +19,8 @@ Icoontje komt er aan de zijkant bij als je naar beneden scrollt
 
 
 * Responsive Web Design - The Viewport
-'''
+```
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-'''
+```
 
 https://www.w3schools.com/css/css_rwd_viewport.asp
