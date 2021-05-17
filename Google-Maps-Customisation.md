@@ -12,6 +12,8 @@
   * enable billing, setup a billing alert of €1/month https://console.cloud.google.com/billing/01CA83-831514-BABF85/budgets?project=aardappeloproer1917
   * enable javascript API, API list: https://console.cloud.google.com/google/maps-apis/api-list?project=aardappeloproer1917
   * create API KEY (secret)
+  * API key restricted to boezelaar.mailcenter.eu
+
 
 
 
