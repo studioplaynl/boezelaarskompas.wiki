@@ -1,0 +1,81 @@
+Onderzoek
+
+Een kaart waar de ‘main’ locaties mooi op aangegeven zijn.
+Op de kaart kan je ook je huidige locatie zien: afhankelijk van of die functie nodig is.
+
+Gebruiken we een ouderwetse kaart of gewoon een nieuwe kaart?
+
+In de browser de camera activeren of je camera feed naast een oude foto te krijgen
+AR in de brower?
+
+Een AR scene 
+
+
+AR in the browser
+https://github.com/AR-js-org/AR.js
+https://ar-js-org.github.io/AR.js-Docs/
+
+Idee: nummerbord van een pand gebruiken als IMAGE die je met je camera kan scannen
+
+Voorbeeld: Nummerbord van winkel waar kinderen van 
+
+
+
+Interactieve 360 pano images 
+https://aramvr.medium.com/8-javascript-tools-to-create-360-degree-photosphere-viewers-85261f86aeb3
+
+Aframe
+Embed multiple 360 pano in aframe
+
+https://leemark.github.io/embed360/
+
+
+
+ToDo
+Een kaart maken met iconen waar je op kan klikken
+Een kaart maken met iconen waar je met GPS doorheen kan lopen
+
+
+Demo van AR met IMAGE
+Demo van AR met GPS
+
+
+Een 360 foto waar je doorheen kan scrollen en waar in informatie zit
+
+Voorbeelden
+Foto van aardappelboot: 
+
+
+Tabakszaak Eland
+Elandsgracht 126VI, 1016 VB Amsterdam
+
+
+
+Pakhuis Spitsbergen
+Brouwersgracht 206-200
+V.l.n.r. pakhuis Het kleine groene Hert, pakhuis Spitsbergen, pakhuis Nijptang.
+
+
+Hoofdpersonen
+Ijzeren Mie - Winkel Czaar Peterstraat
+
+
+
+Bespreking
+Ik merkte bij het maken van voorbeelden dat er veel tijd in gaat zitten dus ik dacht het is beter om het eerst van te voren te bespreken
+
+Heeft een locatie based app wel zin? 
+In hoeverre kunnen mensen iets ervaren ter plekke?
+Zijn er genoeg locaties waar iets te zien is? Wat is er te zien?
+Zijn de locaties niet te ver uit elkaar?
+Is lezen en lopen wel leuk? Werkt audio dan niet beter (wandelen en luisteren)?
+Sluit je niet heel veel mensen uit als het locatie based is?
+Er zijn wel locatie based elementen te verzinnen
+Extratjes die leuk zijn of tot de verbeelding spreken
+Promotie ter plekke of op andere plekken met QR markers
+
+De opmaak van de website:
+Het wordt al snel een verticale scoller
+Er kan wel gespeeld worden met horizontaal scrollen, maar je moet hier ook niet te ver in gaan, kan verwarrend werken.
+360 panorama’s waar je in kan scrollen en klikken werken wel consistent
+Misschien met ook tekst er onder in HMTL.
