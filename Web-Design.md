@@ -1,6 +1,6 @@
 Flexbox design
 
-Combineren van horizontaal te scrollen content met verticaal te scrollen content
+* Combineren van horizontaal te scrollen content met verticaal te scrollen content
 https://css-tricks.com/pure-css-horizontal-scrolling/
 
 https://codeburst.io/how-to-create-horizontal-scrolling-containers-d8069651e9c6
@@ -10,7 +10,7 @@ https://uxdesign.cc/creating-horizontal-scrolling-containers-the-right-way-css-g
 Working: https://stackoverflow.com/questions/38901166/horizontal-scrollable-divs-in-a-bootstrap-row
 
 
-Spelen met side bar iconen die personen voorstellen, die je kan ‘opsparen’:
+* Spelen met side bar iconen die personen voorstellen, die je kan ‘opsparen’:
 
    Icoontje komt er aan de zijkant bij als je naar beneden scrollt.  
 
