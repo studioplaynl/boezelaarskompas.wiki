@@ -29,5 +29,15 @@ The StyledMapType allows you to customize the presentation of the standard Googl
 
 For more information about the StyledMapType, see the guide to styled maps. https://developers.google.com/maps/documentation/javascript/styling
 
+* Custom Map Types
 
+The Maps JavaScript API supports the display and management of custom map types, allowing you to implement your own map imagery or tile overlays.
 
+Several possible map type implementations exist within the Maps JavaScript API:
+
+Standard tile sets consisting of images which collectively constitute full cartographic maps. These tile sets are also known as base map types. These map types act and behave like the existing default map types: roadmap, satellite, hybrid and terrain. You can add your custom map type to a Map's mapTypes array to allow the UI within the Maps JavaScript API to treat your custom map type as a standard map type (by including it in the MapType control, for example).
+Image tile overlays which display on top of existing base map types. Generally, these map types are used to augment an existing map type to display additional information and are often constrained to specific locations and/or zoom levels. Note that these tiles may be transparent, allowing you to add features to existing maps.
+Non-image map types, which allow you to manipulate the display of map information at its most fundamental level.
+Each of these options relies on creating a class that implements the MapType interface. Additionally, the ImageMapType class provides some built-in behavior to simplify the creation of imagery map types.
+
+https://developers.google.com/maps/documentation/javascript/coordinates
