@@ -1,5 +1,5 @@
 ToDo
-* content dynamisch laden na klikken Marker https://css-tricks.com/dynamic-page-replacing-content/
+* content dynamisch laden na klikken Marker https://css-tricks.com/rethinking-dynamic-page-replacing-content/
 
 ---
 * Demo van AR met IMAGE
