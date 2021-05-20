@@ -1,6 +1,5 @@
 ToDo
-* custom markers https://developers.google.com/maps/documentation/javascript/custom-markers
-
+* content dynamisch laden na klikken Marker https://css-tricks.com/dynamic-page-replacing-content/
 
 ---
 * Demo van AR met IMAGE
