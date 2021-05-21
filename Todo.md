@@ -4,8 +4,6 @@ ToDo
   * https://stackoverflow.com/questions/45030059/how-to-dynamically-load-content-into-div-using-javascript/45030819
   * https://stackoverflow.com/questions/14735762/load-html-page-dynamically-into-div-with-jquery
   * https://code-boxx.com/display-dynamic-content-html/
-  * https://makitweb.com/dynamically-load-content-in-bootstrap-modal-with-ajax/
-
 ---
 * Demo van AR met IMAGE
 * Demo van AR met GPS
