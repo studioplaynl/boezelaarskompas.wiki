@@ -5,6 +5,8 @@
 + Three.js rendering to 2 canvasses works
 + Three.js loading a texture on a plane works, webp file format works
 + Three.js camera controls work
++ Three.js Scene background white
+
 
 
 ***
