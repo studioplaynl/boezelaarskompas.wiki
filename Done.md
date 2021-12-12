@@ -1,3 +1,11 @@
++ FTP boezelaarskompas.nl
++ SSL certificate boezelaarskompas.nl
++ webp image 1MB size, uploaded to boezelaarskompas.nl
++ Three.js works
++ Three.js rendering to 2 canvasses works
++ Three.js loading a texture on a plane works, webp file works
++ 
+
 + literatuur onderzoek naar design, AR in de browser, 360 foto's op locatie, interactieve kaarten maken
 + flexbox design werkend
 + 360 panorama's werkend met aframe
