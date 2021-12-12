@@ -1,4 +1,9 @@
 ToDo
++ Ortho camera on map
++ GUI for camera control (debug gui: gui.add( camera.position , 'z', -500, 500 ).step(5))
++ Marker on map: center camera on marker, set an event or variable in the other Three Scene: animate the timeline marker
+
+***
 * content dynamisch laden na klikken Marker 
   * https://css-tricks.com/dynamic-page-replacing-content/
   * https://stackoverflow.com/questions/45030059/how-to-dynamically-load-content-into-div-using-javascript/45030819
