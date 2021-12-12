@@ -6,7 +6,8 @@
 + Three.js loading a texture on a plane works, webp file format works
 + Three.js camera controls work
 + Three.js Scene background white
-
++ Three.js Ortho camera on map
++ Three.js Ortho camera zoomFactor
 
 
 ***
