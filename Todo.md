@@ -1,5 +1,5 @@
 ToDo
-+ make init function etc like here: view-source:http://stemkoski.github.io/Three.js/GUI-Controller.html
+
 + GUI for camera control (debug gui: gui.add( camera.position , 'z', -500, 500 ).step(5)) example: http://stemkoski.github.io/Three.js/GUI-Controller.html
 + Marker on map: center camera on marker, set an event or variable in the other Three Scene: animate the timeline marker
 
