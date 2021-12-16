@@ -10,6 +10,10 @@
 + Three.js Ortho camera zoomFactor
 + make init function etc like here: view-source:http://stemkoski.github.io/Three.js/GUI-Controller.html
 + mouse over on sprite https://threejs.org/examples/#webgl_raycast_sprite
++ mouse up on sprite
++ UI texture on sprite
++ html slider wth three.js https://www.w3schools.com/howto/howto_js_rangeslider.asp
+
 
 
 ***
