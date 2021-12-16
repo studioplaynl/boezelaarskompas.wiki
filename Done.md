@@ -8,6 +8,8 @@
 + Three.js Scene background white
 + Three.js Ortho camera on map
 + Three.js Ortho camera zoomFactor
++ make init function etc like here: view-source:http://stemkoski.github.io/Three.js/GUI-Controller.html
++ mouse over on sprite https://threejs.org/examples/#webgl_raycast_sprite
 
 
 ***
