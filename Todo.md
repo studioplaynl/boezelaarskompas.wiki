@@ -1,4 +1,15 @@
 ToDo
++ google tilemaps from images :
+https://gis.stackexchange.com/questions/16986/steps-to-creating-a-geotiff
+
+Thanks everyone for the assistance! After a bit of tinkering around here's what I ended up doing (for anyone else who stumbles upon this):
+
+Convert image to .tif via ImageMagick (included on the CentOS system I'm using).
+Used libgeotif's listgeo to extract the metadata from an example GeoTIFF using a similar coordinate/projection space.
+Worked out what the world file values should be.
+Using the reverse-engineered metadata and the world file I created, installed the GeoTIFF metadata using libgeotif's geotifcp.
+Opened the image in Google Earth and it snapped to the right spot/orientation. Worked like a charm!
+
 
 + Marker on map: center camera on marker, set an event or variable in the other Three Scene: animate the timeline marker
 
