@@ -1,6 +1,11 @@
-AR in the browser
-https://github.com/AR-js-org/AR.js
-https://ar-js-org.github.io/AR.js-Docs/
+A FRAME
++ mouse cursor in the scene  <a-scene cursor="rayOrigin: mouse">
++ clicking on links example https://glitch.com/edit/#!/sequoia-curious-saga?path=index.html%3A29%3A3
++ 
+
+AR in the browser   
+https://github.com/AR-js-org/AR.js   
+https://ar-js-org.github.io/AR.js-Docs/   
 
 Idee: nummerbord van een pand gebruiken als IMAGE die je met je camera kan scannen
 
