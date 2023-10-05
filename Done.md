@@ -22,7 +22,6 @@
 + literatuur onderzoek naar design, AR in de browser, 360 foto's op locatie, interactieve kaarten maken
 + flexbox design werkend
 + 360 panorama's werkend met aframe
-+ voorbeeld website: http://boezelaar.mailcenter.eu/
 + [[Lijst van Coordinaten|Coordinaten Lijst]]
 * Google Maps API tests
   * create project : aardappeloproer1917
